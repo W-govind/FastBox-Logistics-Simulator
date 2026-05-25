@@ -1,0 +1,8 @@
+Metric,Value
+Top Performer Agent ID,A3
+Packages Delivered,1
+Total Distance Traveled,14.14
+Route Efficiency (Distance/Pkg),14.14
+Total Travel Delays (Minutes),35.8
+Initial Location,"[95.0, 30.0]"
+Final Location,"[105.0, 20.0]"

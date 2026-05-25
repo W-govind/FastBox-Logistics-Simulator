@@ -11,5 +11,4 @@ venv/
 ENV/
 
 # Local reports and outputs
-report.json
-top_performer.csv
+# (report.json and top_performer.csv are tracked for submission)
